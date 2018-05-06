@@ -1,2 +1,4 @@
 > include './vendor/autoload.php'
-> $eu =new \Eumm\Eumm()
+> $eum = new \Eumm\Eumm("xxxxx", "xxxxx", "xxxxxx");
+> print $eum->getAccountBalance();
+> var_dump($eum->getAccountDetails("237xxxxxxxxx")->getPlan());
