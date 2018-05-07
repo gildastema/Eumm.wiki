@@ -1,6 +1,8 @@
 > include './vendor/autoload.php'
 
-> $eum = new \Eumm\Eumm("xxxxx", "xxxxx", "xxxxxx");
+This is give by express union after the creation
+account
+> $eum = new \Eumm\Eumm("id", "key", "pwd");
 
 > print $eum->getAccountBalance();
 
