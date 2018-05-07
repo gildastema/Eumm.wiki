@@ -1,6 +1,6 @@
 > include './vendor/autoload.php'
 
-This is give by express union after the creation
+The id, key and pwd  is give by express union after the creation
 account
 > $eum = new \Eumm\Eumm("id", "key", "pwd");
 
